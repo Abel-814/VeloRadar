@@ -1,0 +1,6 @@
+{
+  "name": "VeloRadar",
+  "description": "Radar óptico de velocidad con cámara en tiempo real, calibración por escala métrica, detección de objetos con filtro NMS, fotodetección automática de infracciones y exportación de reportes CSV y PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">VeloRadar</string>
+    <string name="nav_radar">Radar</string>
+    <string name="nav_evidence">Evidencia</string>
+    <string name="nav_settings">Ajustes</string>
+    <string name="camera_permission_title">Acceso a Cámara Requerido</string>
+    <string name="camera_permission_desc">VeloRadar analiza fotogramas en tiempo real de forma 100% local para detectar objetos, calibrar distancias y calcular velocidades sin subir video a la nube.</string>
+    <string name="camera_permission_grant">Conceder Permiso</string>
+    <string name="camera_permission_settings">Abrir Configuración</string>
+    <string name="calibrate_btn">Calibrar</string>
+    <string name="calibrating_hint">Toca 2 puntos en la pista para trazar la distancia de referencia</string>
+    <string name="capture_manual">Captura Manual</string>
+    <string name="auto_capture_label">Auto-Foto</string>
+    <string name="export_csv">Exportar CSV</string>
+    <string name="export_pdf">Exportar PDF</string>
+    <string name="empty_evidence_title">Sin evidencias registradas</string>
+    <string name="empty_evidence_subtitle">Activa Auto-Foto en el radar para capturar excesos de velocidad automáticamente, o usa Captura Manual.</string>
+</resources>
